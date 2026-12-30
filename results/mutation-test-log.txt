@@ -1,0 +1,22 @@
+VCD info: dumpfile results/wave.vcd opened for output.
+T1 expected=0 observed=0 PASS
+T2 expected=0 observed=0 PASS
+T3 expected=0 observed=0 PASS
+T4 expected=0 observed=1 FAIL
+T5 expected=0 observed=1 FAIL
+T6 expected=0 observed=1 FAIL
+T7 expected=0 observed=1 FAIL
+T8 expected=1 observed=1 PASS
+T9 expected=0 observed=0 PASS
+T10 expected=0 observed=0 PASS
+T11 expected=0 observed=0 PASS
+T12 expected=0 observed=0 PASS
+T13 expected=0 observed=0 PASS
+T14 expected=0 observed=0 PASS
+T15 expected=0 observed=0 PASS
+T16 expected=0 observed=0 PASS
+Rows: 16  Failures: 4
+V01 normal: expected=1 observed=1 PASS
+V02 missing: expected=x observed=1 FAIL
+V03 violation: expected=REJECTED observed=REJECTED PASS
+RESULT: 5 TEST(S) FAILED
